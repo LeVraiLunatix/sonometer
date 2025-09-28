@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Sonomètre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Sonomètre 🎚️</h1>
+  <div class="meter">
+    <div class="level"></div>
+  </div>
+  <button id="settingsBtn">⚙️ Paramètres</button>
+  <div class="notif" id="notif"></div>
+
+  <!-- Menu paramètres -->
+  <div id="settingsMenu" class="settings-menu">
+    <div class="settings-content">
+      <h2>⚙️ Paramètres</h2>
+      <label for="micSelect">Micro :</label>
+      <select id="micSelect"></select>
+
+      <label for="sensitivityRange">Sensibilité :</label>
+      <input type="range" id="sensitivityRange" min="0.1" max="10" step="0.1" value="1">
+      <span id="sensitivityValue">1.0</span>
+      
+      <div class="settings-buttons">
+        <button id="saveSettings">✅ Valider</button>
+        <button id="closeSettings">❌ Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
